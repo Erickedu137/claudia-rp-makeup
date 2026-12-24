@@ -1,0 +1,1 @@
+{"private":true,"type":"module","dependencies":{"sharp":"*","ffmpeg-static":"*"},"scripts":{"build":"node fotos.mjs && node ig.mjs && node build.mjs && node v3.mjs && node v4.mjs"}}

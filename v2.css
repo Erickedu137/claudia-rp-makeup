@@ -1,0 +1,89 @@
+/* ===== V2: sin letra manuscrita ===== */
+.t-text,.pk-n,.q button,.dcap .dtx,.cf input,.cf select,.cf textarea,footer .soc{font-variation-settings:'opsz' 18}
+.pk-n,.q button,.cf input,.cf select,.cf textarea{font-weight:500}
+.hw{font-family:inherit;font-size:1em;line-height:inherit;font-style:italic;padding:0}
+.lbl{font:700 13px/1 var(--sans);letter-spacing:1.9px;text-transform:uppercase}
+.lgc{display:block;height:auto;fill:currentColor}
+.hdr .logo .lgc{width:62px}.hdr .logo{top:18px}
+#loader .lg{text-align:center}#loader .lgc{width:min(190px,44vw);margin:0 auto}
+#loader .lgn{display:block;margin-top:22px;font:700 11px/1 var(--sans);letter-spacing:6px;text-indent:6px;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border:1px solid currentColor;font:700 12px/1.2 var(--sans);letter-spacing:1.6px;text-transform:uppercase;text-align:center;transition:background .4s,color .4s,border-color .4s}
+.btn.full{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.full:hover{background:transparent;color:var(--ink)}
+a:focus-visible,button:focus-visible,.pk:has(input:focus-visible){outline:2px solid currentColor;outline-offset:4px}
+/* portada */
+.cta{top:50%;transform:translate(-50%,-50%);width:min(44vw,640px)}
+.cta .t{display:block;overflow:hidden}
+.cta .t span{display:block;transform:translateY(105%);transition:transform 1.3s var(--ease)}
+html.hero-in .cta .t span{transform:none}
+.cta .t2 span{transition-delay:.14s}
+.cta .t1{font-family:var(--black);font-size:clamp(56px,7.7vw,124px);line-height:.92;text-transform:uppercase}
+.cta .t2{font-family:var(--didone);font-size:clamp(62px,8.7vw,140px);line-height:1;text-transform:uppercase}
+.cta h2{margin:0 0 26px}
+.cta .ln{font-size:clamp(16px,1.25vw,19px);line-height:1.5;margin:22px auto 30px;max-width:26em}
+.cta .bs{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.cta .ln,.cta .bs{opacity:0;transition:opacity 1s .9s}
+html.hero-in .cta .ln,html.hero-in .cta .bs{opacity:1}
+html.hero-in .cta h2{transition-delay:.5s}
+.cta .btn.full{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.cta .btn:hover{background:var(--paper);color:var(--ink)}
+.cta .btn.full:hover{background:transparent;color:var(--paper)}
+/* trazos de fondo más discretos donde se lee */
+#dust{transition:opacity 1s}
+html:not(.landing-on):not(.pal) #dust{opacity:.45}
+html[data-view=contacto]:not(.landing-on) #dust{opacity:.18}
+/* inicio: antes y después */
+.sec{padding:110px 7vw}
+.h2x{font-weight:400}
+.h2x b,.h2x span{display:block;text-transform:uppercase}
+.h2x b{font-family:var(--black);font-weight:400;font-size:clamp(46px,6.6vw,108px);line-height:.92}
+.h2x span{font-family:var(--didone);font-size:clamp(50px,7vw,114px);line-height:1}
+.ad{display:grid;grid-template-columns:1fr minmax(0,min(44vw,58vh));gap:7vw;align-items:center}
+.ad p{font-size:clamp(17px,1.35vw,21px);line-height:1.55;max-width:30em;margin:30px 0 34px}
+.ad .box .ph{position:relative;width:100%;aspect-ratio:2/3}
+/* inicio: precios (bloque negro) */
+.pr{background:var(--ink);color:var(--paper)}
+.pr .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
+.pr .top p{max-width:24em;font-size:16px;line-height:1.55;opacity:.8}
+.pr a.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) 190px;gap:8px 40px;align-items:center;padding:26px 0;border-top:1px solid rgba(255,255,255,.28);transition:padding .6s var(--ease),background .4s,color .4s}
+.pr a.row:last-child{border-bottom:1px solid rgba(255,255,255,.28)}
+.pr .n{font-family:var(--didone);font-size:clamp(28px,3.1vw,50px);line-height:1.05;font-variation-settings:'opsz' 30}
+.pr .i{font-size:15px;line-height:1.5;opacity:.8}
+.pr .p{font-weight:700;font-size:clamp(17px,1.5vw,22px);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pr .p small{display:block;font-weight:400;font-size:12px;opacity:.8;margin-top:4px}
+@media (hover:hover){.pr a.row:hover{background:var(--paper);color:var(--ink);padding-left:24px;padding-right:24px}}
+/* inicio: pasos */
+.st ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:5vw;margin-top:64px}
+.st li{border-top:2px solid var(--ink);padding-top:22px}
+.st li i{font:400 44px/1 var(--black)}
+.st h3{font-family:var(--didone);font-weight:500;font-size:clamp(25px,2.2vw,34px);line-height:1.1;margin:18px 0 12px;font-variation-settings:'opsz' 24}
+.st li p{font-size:16px;line-height:1.6;max-width:26em}
+.hinv{padding-top:60px}
+/* filtros de trabajos */
+.flt{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:-30px 5vw 60px}
+.flt button{min-height:44px;padding:0 18px;border:1px solid var(--ink);font:700 11px/1 var(--sans);letter-spacing:1.4px;text-transform:uppercase;transition:background .3s,color .3s}
+.flt button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.flt[hidden],.tile[hidden]{display:none}
+.tile .hv .sc{font-size:0}
+/* contacto */
+.ct-f .mail{font-size:clamp(34px,4.4vw,68px);font-variation-settings:'opsz' 40;margin-bottom:60px}
+.cf .send{justify-self:start;padding:0 34px;min-height:56px}
+.note{text-align:left}
+@media (max-width:900px){
+  .hdr .logo{top:14px}.hdr .logo .lgc{width:50px}
+  .cta{top:75%;width:100%;padding:0 20px}
+  .cta .t1{font-size:min(14vw,7.4vh)}.cta .t2{font-size:min(15.6vw,8.2vh)}
+  .cta h2{margin:0 0 12px;font-size:11px}
+  .cta .ln{font-size:15px;margin:10px auto 16px}
+  .cta .btn{min-height:46px;padding:0 16px;font-size:11px;letter-spacing:1px}
+  .down{display:none}.pal-t{width:44px;height:44px;left:14px;bottom:26px}.pal-t .sw{grid-template-columns:repeat(2,9px)}.pal-t .sw i{width:9px;height:9px}
+  html.landing-on .pal-t{opacity:0;pointer-events:none}
+  .sec{padding:70px 24px}
+  .ad{grid-template-columns:1fr;gap:36px}
+  .pr .top{margin-bottom:34px}
+  .pr a.row{grid-template-columns:1fr auto;padding:20px 0}.pr .i{grid-column:1/-1;grid-row:2}
+  .st ol{grid-template-columns:1fr;gap:36px;margin-top:40px}
+  .flt{margin:-20px 0 34px;padding:0 16px;gap:8px}.flt button{padding:0 14px}
+  .wk-tabs{margin-bottom:50px;gap:20px;font-size:11px}
+  .cf .send{justify-self:stretch}
+}
