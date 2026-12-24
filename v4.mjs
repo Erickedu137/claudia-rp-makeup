@@ -25,6 +25,7 @@ need(/(<div class="lg"><svg class="lgc"[\s\S]*?<\/svg>)/,m=>m.replaceAll('<path 
 need("const all=Object.values(G.cache);let n=0;","if(hero.texs[0].video)hero.texs[0].video.preload='auto';const all=hero.texs.slice(0,1);let n=0;");
 need("await Promise.race([Promise.all(all.map(t=>t.p)),sleep(8000)]);","await Promise.race([Promise.all([...all.map(t=>t.p),document.fonts.ready]),sleep(3000)]);");
 need("Math.max(0,1500-(performance.now()-t0))+250","Math.max(0,1900-(performance.now()-t0))+150");
+need(/pl\.style\.setProperty\('--p'/g,"pl.style.setProperty('--lp'"); // --p es de la barra antes/después
 need('</style>',()=>fs.readFileSync('v4.css','utf8')+'</style>');
 // caras de frente y nítidas: los acercamientos describen la foto nueva
 fs.writeFileSync('public/index.html',h);

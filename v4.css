@@ -6,7 +6,7 @@
 #loader.show .lgc path:nth-child(2){animation-delay:.15s,1s}
 #loader .lgn{opacity:0;transform:translateY(8px);transition:opacity .6s ease .95s,transform .8s var(--p3o) .95s}
 #loader.show .lgn{opacity:1;transform:none}
-#loader .pl{left:50%;top:calc(50% + min(95px,22vw) + 34px);width:120px;height:1px;margin-left:-60px;transform:scaleX(var(--p,0));transform-origin:left;transition:transform 1.5s var(--p3o),opacity .3s}
+#loader .pl{left:50%;top:calc(50% + min(95px,22vw) + 34px);width:120px;height:1px;margin-left:-60px;transform:scaleX(var(--lp,0));transform-origin:left;transition:transform 1.5s var(--p3o),opacity .3s}
 #loader.open .lg,#loader.open .pl{opacity:0;transition:opacity .28s ease}
 #loader.open .half{transition-delay:.2s}
 @keyframes crDraw{to{stroke-dashoffset:0}}
