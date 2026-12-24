@@ -20,6 +20,12 @@ need(/\n\];\s*\/\* SERVICIOS:/,()=>NUEVOS);
 need(',"foto/foto-soft-glam-22.jpg|full"','');
 need('"foto/foto-soft-glam-10.jpg|small"','"foto/foto-soft-glam-10.jpg|full"');
 need(/"foto\/foto-novia-2\.jpg\|full","foto\/foto-novia-12\.jpg\|small"/,'"foto/foto-novia-12.jpg|full"');
+// entrada del logo: se dibuja solo, y ya no espera a que carguen todas las portadas
+need(/(<div class="lg"><svg class="lgc"[\s\S]*?<\/svg>)/,m=>m.replaceAll('<path ','<path pathLength="1" '));
+need("const all=Object.values(G.cache);let n=0;","if(hero.texs[0].video)hero.texs[0].video.preload='auto';const all=hero.texs.slice(0,1);let n=0;");
+need("await Promise.race([Promise.all(all.map(t=>t.p)),sleep(8000)]);","await Promise.race([Promise.all([...all.map(t=>t.p),document.fonts.ready]),sleep(3000)]);");
+need("Math.max(0,1500-(performance.now()-t0))+250","Math.max(0,1900-(performance.now()-t0))+150");
+need('</style>',()=>fs.readFileSync('v4.css','utf8')+'</style>');
 // caras de frente y nítidas: los acercamientos describen la foto nueva
 fs.writeFileSync('public/index.html',h);
 for(const f of new Set(h.match(/(?:foto|clip|img)\/[\w-]+\.(?:jpg|png|webp|mp4)/g)))if(!fs.existsSync('public/'+f))throw Error('Falta '+f);

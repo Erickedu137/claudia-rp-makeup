@@ -1,0 +1,14 @@
+/* ===== Entrada: el monograma se dibuja, se rellena y abre ===== */
+#loader .lg{background:none;padding:0;opacity:1;transition:none}
+#loader .lgc{overflow:visible}
+#loader .lgc path{fill:var(--ink);fill-opacity:0;stroke:var(--ink);stroke-width:2.2;stroke-dasharray:1;stroke-dashoffset:1}
+#loader.show .lgc path{animation:crDraw 1.15s cubic-bezier(.6,0,.3,1) forwards,crFill .55s ease .85s forwards}
+#loader.show .lgc path:nth-child(2){animation-delay:.15s,1s}
+#loader .lgn{opacity:0;transform:translateY(8px);transition:opacity .6s ease .95s,transform .8s var(--p3o) .95s}
+#loader.show .lgn{opacity:1;transform:none}
+#loader .pl{left:50%;top:calc(50% + min(95px,22vw) + 34px);width:120px;height:1px;margin-left:-60px;transform:scaleX(var(--p,0));transform-origin:left;transition:transform 1.5s var(--p3o),opacity .3s}
+#loader.open .lg,#loader.open .pl{opacity:0;transition:opacity .28s ease}
+#loader.open .half{transition-delay:.2s}
+@keyframes crDraw{to{stroke-dashoffset:0}}
+@keyframes crFill{to{fill-opacity:1}}
+@media (prefers-reduced-motion:reduce){#loader .lgc path{fill-opacity:1;stroke:none}#loader .lgn{opacity:1;transform:none}}
