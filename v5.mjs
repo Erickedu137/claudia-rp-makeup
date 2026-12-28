@@ -24,6 +24,10 @@ need('<h3 class="t-sub">Reserva este look</h3><h4><a href="#" class="js-wa u-lin
  '<h3 class="t-sub">Reserva este look</h3><h4><a href="#/contacto" class="u-line" data-pk="${PKCAT[a.cat]||\'social\'}">Agendar fecha</a> · <a href="#" class="js-wa u-line"');
 need("bindWA($('#albumBox'));bindBA($('#albumBox'));","bindWA($('#albumBox'));bindBA($('#albumBox'));bindPk($('#albumBox'));");
 
+// 2b) sin botón de cambiar a color: la página queda siempre en blanco y negro
+need(/<script>try\{if\(localStorage\.getItem\("crp-pal"\)[^<]*<\/script>/,'<script>try{localStorage.removeItem("crp-pal")}catch(e){}</script>');
+need(/<button class="pal-t" id="palT"[\s\S]*?<\/button>/,'');
+
 // 3) visor de fotos + encabezado legible
 need('async function boot(){',()=>fs.readFileSync('v5.js','utf8')+'\n/* ---------- arranque ---------- */\nasync function boot(){');
 need('</style>\n</head>',()=>fs.readFileSync('v5.css','utf8')+'</style>\n</head>');
