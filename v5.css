@@ -1,0 +1,32 @@
+
+/* V5: visor de fotos */
+#albumBox .ph:not(.next-img):not(.ba) .gli{cursor:zoom-in}
+.lbx{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.94);color:#fff;display:grid;grid-template-rows:1fr auto;padding:64px 80px 28px;opacity:0;transition:opacity .4s var(--ease)}
+.lbx[hidden]{display:none}.lbx:focus{outline:none}
+.lbx.in{opacity:1}
+.lbx-st{min-height:0;display:flex;align-items:center;justify-content:center}
+.lbx-st img,.lbx-st video{max-width:100%;max-height:100%;object-fit:contain;display:block;transform:scale(.97);transition:transform .6s var(--ease)}
+.lbx.in .lbx-st img,.lbx.in .lbx-st video{transform:none}
+.lbx-cap{max-width:560px;margin:18px auto 0;text-align:center}
+.lbx-cap .t-sub{opacity:.6;margin:0 0 6px}
+.lbx-cap .dtx{font-family:var(--didone);font-size:17px;line-height:1.45;margin:0}
+.lbx-cap .t-sub:empty,.lbx-cap .dtx:empty{display:none}
+.lbx-n{position:absolute;left:24px;top:24px;opacity:.6}
+.lbx-x{position:absolute;right:24px;top:20px;padding:6px 0;border-bottom:1px solid currentColor}
+.lbx-a{position:absolute;top:50%;transform:translateY(-50%);width:56px;height:56px;font-size:22px;opacity:.7;transition:opacity .3s}
+.lbx-a:hover{opacity:1}.lbx-p{left:12px}.lbx-q{right:12px}
+.lbx.one .lbx-a,.lbx.one .lbx-n{display:none}
+html.lbx-on .hdr,html.lbx-on .pal-t{opacity:0;pointer-events:none}
+@media (max-width:760px){
+  .lbx{padding:58px 0 22px}
+  .lbx-cap{padding:0 22px}.lbx-cap .dtx{font-size:16px}
+  .lbx-a{top:auto;bottom:14px;transform:none;width:48px;height:48px}.lbx-p{left:4px}.lbx-q{right:4px}
+  .lbx-n{left:18px;top:22px}.lbx-x{right:18px}
+}
+@media (prefers-reduced-motion:reduce){.lbx,.lbx-st img,.lbx-st video{transition:none}}
+/* V5: velo detrás del encabezado en celular, para que el menú no se encime con el texto */
+@media (max-width:760px){
+  .hdr::before{content:'';position:absolute;inset:0 0 auto;height:72px;background:linear-gradient(var(--paper) 45%,transparent);opacity:0;transition:opacity .5s,background .5s;pointer-events:none;z-index:-1}
+  html.scd:not(.menu):not(.landing-on) .hdr::before{opacity:.94}
+  html.hdr-inv .hdr::before{background:linear-gradient(var(--ink) 45%,transparent)}
+}

@@ -1,1 +1,1 @@
-{"private":true,"type":"module","dependencies":{"sharp":"*","ffmpeg-static":"*"},"scripts":{"build":"node fotos.mjs && node ig.mjs && node build.mjs && node v3.mjs && node v4.mjs"}}
+{"private":true,"type":"module","dependencies":{"sharp":"*","ffmpeg-static":"*","@fontsource-variable/bodoni-moda":"^6.0.0","@fontsource/archivo-black":"^6.0.0","@fontsource/montserrat":"^6.0.1"},"scripts":{"build":"node fotos.mjs && node ig.mjs && node build.mjs && node v3.mjs && node v4.mjs && node v5.mjs"}}
